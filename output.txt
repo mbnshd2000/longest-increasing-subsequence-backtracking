@@ -1,0 +1,7 @@
+Enter numbers separated by spaces: 10 9 2 5 3 7 7 101 18
+Input sequence:
+[10, 9, 2, 5, 3, 7, 7, 101, 18]
+Longest strictly increasing subsequence:
+[2, 5, 7, 101]
+Length: 4
+
